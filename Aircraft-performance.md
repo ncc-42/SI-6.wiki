@@ -1,0 +1,3 @@
+The aircraft is currently under testing phase. Thus, it is needed to take all information with "grains of salt."
+
+The aircraft's design is for a maximum of speed, altitude, and range. The target initially set was Mach 2.4, and an altitude ceiling of 20 kilometres. However, aircraft prototypes' performance has exceeded these targets. A speed of at least Mach 2.8 and an altitude ceiling of 22 kilometres is now considered possible, although this is only an estimate. The engine's internal temperature limits its safe performance to Mach 2.85, so it is extremely unlikely that the aircraft will be able to exceed this speed. Range is currently untested.
