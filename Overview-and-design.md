@@ -1,3 +1,0 @@
-The Wasp is a 4th generation fighter with short takeoff and landing (STOL) capability. It is designed with emphasis on low costs and maintenance requirements, high speed and altitude capability, and reasonable combat performance.
-
-The role of the aircraft is to provide air defence and air superiority capabilities without support of large funding, AWACS/aerial tankers, or properly maintained airfields. Its design is fairly versatile, so later versions might incorporate other capabilities, possibly in specialised variants of the aircraft. It is designed to excel at interception of enemy targets, with speed and altitude as high priorities.
